@@ -9,3 +9,16 @@ __pycache__/
 .pytest_cache/
 *.egg-info/
 strace_output*.txt
+
+# Written while the service runs: never published, and left on disk to be read.
+# The shared logger's folder (the live log, its closed copies and its lock file).
+logs/
+# Cognee's tracking identifier and the folders it uses when no setting moves them.
+.anon_id
+.cognee_cache/
+.cognee_system/
+.data_storage/
+# Runtime databases, wherever a setting places them.
+*.duckdb
+*.duckdb.wal
+*.duckdb.tmp/
