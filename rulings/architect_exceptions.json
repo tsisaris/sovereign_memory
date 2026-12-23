@@ -12,5 +12,15 @@
     "decided_by": "Shawn, through the Claude chat",
     "decided_on": "2026-10-20",
     "pull_request": 17
+  },
+  {
+    "paths": [
+      "packages/graphiti_duckdb/tests/llm_client/test_cache.py.off_20261102",
+      "packages/mem0_duckdb/tests/memory/test_storage.py.off_20261102"
+    ],
+    "ruling": "Set-aside copies are removed once they are held in history: nothing in the ecosystem keeps a dated set-aside copy (SA_17 and Law 30; decisions list 2026-12-21 09:35, row 1.17; order THING1_COPIES_20261221, to do 2).",
+    "decided_by": "foundation mechanic, decisions list 2026-12-21 09:40",
+    "decided_on": "2026-12-21",
+    "pull_request": 37
   }
 ]
