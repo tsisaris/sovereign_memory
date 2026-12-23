@@ -1,0 +1,29 @@
+{
+  "about": "Every check this repository's pull requests must pass, rendered by the portable template and run on the laptop by portable_system's src/check_loop.py inside the image below (GitHub's machines are never used for checks). The box makes the environments ready before the first row, each built once from its pinned record with every file's fingerprint required, and shows them read-only (src/check_environment.py): PROJECT_ENVIRONMENT is the one this project is checked in, CHECKERS_ENVIRONMENT the checking tools'. No row makes an environment, installs anything or names a version; the install row proves the project's environment's kind and that it is what its record names. Each group is posted on the pull request's newest commit as one commit status under its name; a blocking group's failure stops the merge, an advisory group's never does. Adding a check is adding a row in the template.",
+  "image": "catthehacker/ubuntu@sha256:c58e2b364da03b0c804c7d660f2ecbedf2f221a382b9baa0b344b0144780ff43",
+  "apt_packages": [],
+  "downloads": [],
+  "python_version": "3.12",
+  "document_paths": ["docs/**", "**/*.md", "**/*.jsonl"],
+  "groups": [
+    {
+      "name": "gating checks",
+      "blocking": true,
+      "rows": [
+        {"name": "install", "stops_the_group": true, "run": "if [ -z \"$PROJECT_ENVIRONMENT\" ]; then echo \"$PROJECT_ENVIRONMENT_REFUSED\"; exit 1; fi; \"$PROJECT_ENVIRONMENT/bin/python\" -c \u0027import sys; v = \"%d.%d\" % sys.version_info[:2]; assert v == \"3.12\", \"Expected Python 3.12 for environment sovereign_tools, got \" + sys.version\u0027 || exit 1; SOVEREIGN_ROOT=$SOVEREIGN_HOME \"$PROJECT_ENVIRONMENT/bin/python\" -I -B $SOVEREIGN_HOME/shared/shared_environment_check.py kind \"$PROJECT_ENVIRONMENT\" || exit 1; said=$(uv pip sync --offline --dry-run --require-hashes --python \"$PROJECT_ENVIRONMENT/bin/python\" \"$PROJECT_ENVIRONMENT/share/sovereign/build_list.txt\" 2\u003e\u00261); echo \"$said\"; case \"$said\" in *\"Would make no changes\"*) ;; *) echo \"FAIL: the environment is not what its record names.\"; exit 1;; esac"},
+        {"name": "pre-commit", "stops_the_group": false, "run": "export PATH=\"$PROJECT_ENVIRONMENT/bin:$PATH\"; pre-commit run --all-files --show-diff-on-failure"},
+        {"name": "deptry", "stops_the_group": false, "run": "export PATH=\"$PROJECT_ENVIRONMENT/bin:$PATH\"; roots=$(find src tests -mindepth 2 -name \u0027*.py\u0027 -printf \u0027%h\\n\u0027 | LC_ALL=C sort -u | while IFS= read -r d; do [ -e \"$d/__init__.py\" ] || printf \u0027%s \u0027 \"$d\"; done); deptry src tests $roots \u003e deptry_output.txt 2\u003e\u00261; status=$?; cat deptry_output.txt; if grep -q \u0027^Assuming\u0027 deptry_output.txt; then echo \"FAIL: deptry guessed a package\u0027s module name instead of reading it from an installed package.\"; exit 1; fi; exit $status"},
+        {"name": "tests", "stops_the_group": false, "run": "export PATH=\"$PROJECT_ENVIRONMENT/bin:$PATH\"; python -m pytest; status=$?; if [ \"$status\" -eq 5 ]; then echo \"NO TESTS COLLECTED: a pass. Nothing fails because no tests exist; existing tests still run.\"; exit 0; fi; exit $status"}
+      ]
+    },
+    {
+      "name": "advisory checks (reported, never blocking)",
+      "blocking": false,
+      "rows": [
+        {"name": "vulture", "stops_the_group": false, "run": "export PATH=\"$CHECKERS_ENVIRONMENT/bin:$PATH\"; vulture src --min-confidence 80"},
+        {"name": "radon", "stops_the_group": false, "run": "export PATH=\"$CHECKERS_ENVIRONMENT/bin:$PATH\"; radon cc -n C src \u0026\u0026 radon mi -n B src"},
+        {"name": "semgrep", "stops_the_group": false, "run": "export PATH=\"$CHECKERS_ENVIRONMENT/bin:$PATH\"; semgrep scan --config rules --metrics off --error src"}
+      ]
+    }
+  ]
+}
