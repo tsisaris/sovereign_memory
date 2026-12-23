@@ -17,6 +17,10 @@ dependencies = [
 [project.entry-points."sqlalchemy.dialects"]
 "duckdb.aio" = "duckdb_sqlalchemy_async.duckdb_sqlalchemy_async_dialect:DuckDBAsyncDialect"
 
+[dependency-groups]
+# The tool that builds this project's own packages, so the lock names it with its fingerprint (Law 11).
+build = ["hatchling==1.32.4"]
+
 [tool.uv]
 cache-keys = [
     { file = "pyproject.toml" },

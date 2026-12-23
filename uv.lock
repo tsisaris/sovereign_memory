@@ -1,5 +1,5 @@
 version = 1
-revision = 3
+revision = 5
 requires-python = ">=3.12, <3.14"
 resolution-markers = [
     "python_full_version >= '3.13'",
@@ -53,7 +53,7 @@ dependencies = [
     { name = "frozenlist" },
     { name = "multidict" },
     { name = "propcache" },
-    { name = "typing-extensions", marker = "python_full_version < '3.13' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "typing-extensions", marker = "python_full_version < '3.13'" },
     { name = "yarl" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/6c/4c/bdccd81e9ee225b69c60e7766c9a5b05364f118f4d383713b89a682d772d/aiohttp-3.14.5.tar.gz", hash = "sha256:5558a7f5a05af9ecf744af91e5baefc436f93c9333e656c27ec253f9a6bbe178", size = 8078052, upload-time = "2026-10-11T01:05:12.408Z" }
@@ -117,7 +117,7 @@ version = "1.4.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "frozenlist" },
-    { name = "typing-extensions", marker = "python_full_version < '3.13' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "typing-extensions", marker = "python_full_version < '3.13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/61/62/06741b579156360248d1ec624842ad0edf697050bbaf7c3e46394e106ad1/aiosignal-1.4.0.tar.gz", hash = "sha256:f47eecd9468083c2029cc99945502cb7708b082c232f9aca65da147157b251c7", size = 25007, upload-time = "2025-07-03T22:54:43.528Z" }
 wheels = [
@@ -462,7 +462,7 @@ name = "cffi"
 version = "2.1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "pycparser", marker = "implementation_name != 'PyPy' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "pycparser", marker = "implementation_name != 'PyPy'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/9e/ef/008a1939e372c06329a3fce4279c02f328488f3526744906eeec3da7ad5f/cffi-2.1.1.tar.gz", hash = "sha256:dd31f52ea1086513bb9df30f8fcee9b8918323ae067a3d5b78bc826a000712be", size = 530807, upload-time = "2026-08-03T21:21:18.939Z" }
 wheels = [
@@ -570,7 +570,7 @@ name = "click"
 version = "8.4.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/76/d4/81420972a676e8ffea40450d8c8c92943e7218a78fe9b64359836cc9876b/click-8.4.2.tar.gz", hash = "sha256:9a6cea6e60b17ebe0a44c5cc636d94f09bd66142c1cd7d8b4cd731c4917a15f6", size = 338000, upload-time = "2026-06-24T17:45:15.148Z" }
 wheels = [
@@ -765,7 +765,7 @@ name = "cryptography"
 version = "50.0.2"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "cffi", marker = "platform_python_implementation != 'PyPy' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "cffi", marker = "platform_python_implementation != 'PyPy'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/9d/af/182eb91b0df3fe75c4d9f26fe70684569566745f6ba7e5c9c73a862c5252/cryptography-50.0.2.tar.gz", hash = "sha256:7b46165bb56eb4704e2eaaf86f3c940d19154535d9b0ca7d6d590b04060e00d5", size = 880623, upload-time = "2026-09-30T15:30:04.884Z" }
 wheels = [
@@ -816,10 +816,10 @@ version = "0.85.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "argcomplete" },
-    { name = "black", marker = "sys_platform != 'emscripten' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "black", marker = "sys_platform != 'emscripten'" },
     { name = "genson" },
     { name = "inflect" },
-    { name = "isort", marker = "sys_platform != 'emscripten' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "isort", marker = "sys_platform != 'emscripten'" },
     { name = "jinja2" },
     { name = "pydantic" },
     { name = "pyyaml" },
@@ -918,13 +918,13 @@ dependencies = [
     { name = "giturlparse" },
     { name = "humanize" },
     { name = "jsonpath-ng" },
-    { name = "orjson", marker = "(platform_python_implementation != 'PyPy' and sys_platform != 'emscripten') or (platform_python_implementation == 'PyPy' and extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (platform_python_implementation == 'PyPy' and extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev') or (sys_platform == 'emscripten' and extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (sys_platform == 'emscripten' and extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "orjson", marker = "platform_python_implementation != 'PyPy' and sys_platform != 'emscripten'" },
     { name = "packaging" },
     { name = "pathvalidate" },
     { name = "pendulum" },
     { name = "pluggy" },
     { name = "pytz" },
-    { name = "pywin32", marker = "sys_platform == 'win32' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "pywin32", marker = "sys_platform == 'win32'" },
     { name = "pyyaml" },
     { name = "requests" },
     { name = "requirements-parser" },
@@ -937,7 +937,7 @@ dependencies = [
     { name = "tomlkit" },
     { name = "typing-extensions" },
     { name = "tzdata" },
-    { name = "win-precise-time", marker = "(python_full_version < '3.13' and os_name == 'nt') or (python_full_version >= '3.13' and extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (python_full_version >= '3.13' and extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev') or (os_name != 'nt' and extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (os_name != 'nt' and extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "win-precise-time", marker = "python_full_version < '3.13' and os_name == 'nt'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/93/a8/fab4e86b8c9a6f7c04c5ecdb9a7d18297b6ecf6c92e13115eed033714ee7/dlt-1.30.0.tar.gz", hash = "sha256:46157b4c75aabde40c8b12af005e27d51ddde693ebbc2d338682ee0b19527d5b", size = 1155778, upload-time = "2026-08-11T13:21:57.707Z" }
 wheels = [
@@ -1015,6 +1015,11 @@ dependencies = [
     { name = "sqlalchemy" },
 ]
 
+[package.dev-dependencies]
+build = [
+    { name = "hatchling" },
+]
+
 [package.metadata]
 requires-dist = [
     { name = "alembic", specifier = "==1.13.3" },
@@ -1022,6 +1027,9 @@ requires-dist = [
     { name = "duckdb-engine", specifier = "==0.17.0" },
     { name = "sqlalchemy", specifier = "==2.0.39" },
 ]
+
+[package.metadata.requires-dev]
+build = [{ name = "hatchling", specifier = "==1.32.4" }]
 
 [[package]]
 name = "email-validator"
@@ -1463,6 +1471,22 @@ wheels = [
 ]
 
 [[package]]
+name = "hatchling"
+version = "1.32.4"
+source = { registry = "https://pypi.org/simple" }
+dependencies = [
+    { name = "packaging" },
+    { name = "pathspec" },
+    { name = "pluggy" },
+    { name = "tomlkit" },
+    { name = "trove-classifiers" },
+]
+sdist = { url = "https://files.pythonhosted.org/packages/f6/97/b5312f01a8c6daf729a9d272dd442e0c546dbcc630495788786c4b567ed0/hatchling-1.32.4.tar.gz", hash = "sha256:c4468f73144c054d2aab4ef0f0378c43b9878bf07f8ffd6b79690e970d375f07", size = 58065, upload-time = "2026-09-20T22:48:45.398Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/5f/80/91f51f439c05d4ec4623c22928ce16a938d6d793bf709477830823497859/hatchling-1.32.4-py3-none-any.whl", hash = "sha256:08ecf7548fb48205e7f213d70c71e67b8271b7242093dc3f1da578b42c734a2c", size = 78748, upload-time = "2026-09-20T22:48:44.19Z" },
+]
+
+[[package]]
 name = "hf-xet"
 version = "1.7.0"
 source = { registry = "https://pypi.org/simple" }
@@ -1575,7 +1599,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "filelock" },
     { name = "fsspec" },
-    { name = "hf-xet", marker = "platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'arm64' or platform_machine == 'x86_64' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "hf-xet", marker = "platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'arm64' or platform_machine == 'x86_64'" },
     { name = "packaging" },
     { name = "pyyaml" },
     { name = "requests" },
@@ -1592,7 +1616,7 @@ name = "humanfriendly"
 version = "10.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "pyreadline3", marker = "sys_platform == 'win32' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "pyreadline3", marker = "sys_platform == 'win32'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/cc/3f/2c29224acb2e2df4d2046e4c73ee2662023c58ff5b113c4c1adac0886c43/humanfriendly-10.0.tar.gz", hash = "sha256:6b0b831ce8f15f7300721aa49829fc4e83921a9a301cc7f606be6686a2288ddc", size = 360702, upload-time = "2021-09-17T21:40:43.31Z" }
 wheels = [
@@ -1938,8 +1962,8 @@ name = "loguru"
 version = "0.7.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
-    { name = "win32-setctime", marker = "sys_platform == 'win32' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
+    { name = "win32-setctime", marker = "sys_platform == 'win32'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/3a/05/a1dae3dffd1116099471c643b8924f5aa6524411dc6c63fdae648c4f1aca/loguru-0.7.3.tar.gz", hash = "sha256:19480589e77d47b8d85b2c827ad95d49bf31b0dcde16593892eb51dd18706eb6", size = 63559, upload-time = "2024-12-06T11:20:56.608Z" }
 wheels = [
@@ -2129,7 +2153,7 @@ dependencies = [
     { name = "mcp-types" },
     { name = "opentelemetry-api" },
     { name = "pydantic" },
-    { name = "pyjwt", extra = ["crypto"], marker = "extra == 'extra-15-graphiti-duckdb-mcp-server' or extra != 'group-16-sovereign-memory-advisory' or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "pyjwt", extra = ["crypto"], marker = "extra == 'extra-15-graphiti-duckdb-mcp-server' or extra != 'group-16-sovereign-memory-advisory' or extra == 'group-16-sovereign-memory-dev'" },
     { name = "python-multipart" },
     { name = "pywin32", marker = "sys_platform == 'win32'" },
     { name = "sse-starlette" },
@@ -3050,7 +3074,7 @@ name = "pympler"
 version = "1.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "pywin32", marker = "sys_platform == 'win32' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "pywin32", marker = "sys_platform == 'win32'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/dd/37/c384631908029676d8e7213dd956bb686af303a80db7afbc9be36bc49495/pympler-1.1.tar.gz", hash = "sha256:1eaa867cb8992c218430f1708fdaccda53df064144d1c5656b1e6f1ee6000424", size = 179954, upload-time = "2024-06-28T19:56:06.563Z" }
 wheels = [
@@ -3278,7 +3302,7 @@ source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "attrs" },
     { name = "rpds-py" },
-    { name = "typing-extensions", marker = "python_full_version < '3.13' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "typing-extensions", marker = "python_full_version < '3.13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/22/f5/df4e9027acead3ecc63e50fe1e36aca1523e1719559c499951bb4b53188f/referencing-0.37.0.tar.gz", hash = "sha256:44aefc3142c5b842538163acb373e24cce6632bd54bdb01b21ad5863489f50d8", size = 78036, upload-time = "2025-10-13T15:30:48.871Z" }
 wheels = [
@@ -3677,7 +3701,7 @@ dev = [
     { name = "coverage" },
     { name = "deptry" },
     { name = "duckdb-sqlalchemy-async" },
-    { name = "graphiti-duckdb", extra = ["mcp-server"], marker = "(extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra != 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev') or (extra != 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "graphiti-duckdb", extra = ["mcp-server"], marker = "extra == 'group-16-sovereign-memory-dev' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory')" },
     { name = "letta-memory-model" },
     { name = "mem0-duckdb" },
     { name = "mypy" },
@@ -3758,7 +3782,7 @@ name = "sqlalchemy"
 version = "2.0.39"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "greenlet", marker = "platform_machine == 'AMD64' or platform_machine == 'WIN32' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'ppc64le' or platform_machine == 'win32' or platform_machine == 'x86_64' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "greenlet", marker = "platform_machine == 'AMD64' or platform_machine == 'WIN32' or platform_machine == 'aarch64' or platform_machine == 'amd64' or platform_machine == 'ppc64le' or platform_machine == 'win32' or platform_machine == 'x86_64'" },
     { name = "typing-extensions" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/00/8e/e77fcaa67f8b9f504b4764570191e291524575ddbfe78a90fc656d671fdc/sqlalchemy-2.0.39.tar.gz", hash = "sha256:5d2d1fe548def3267b4c70a8568f108d1fed7cbbeccb9cc166e05af2abc25c22", size = 9644602, upload-time = "2025-03-11T18:27:09.744Z" }
@@ -3815,7 +3839,7 @@ version = "1.8.0"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "anyio" },
-    { name = "typing-extensions", marker = "python_full_version < '3.13' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "typing-extensions", marker = "python_full_version < '3.13'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/e9/0c/6efb252d091ecccd7d62048ae11f0ea35cd75a4fbaeea5e30f9c3bf91d10/starlette-1.8.0.tar.gz", hash = "sha256:1565dc0b35d5737a271ed1e0e04e949f4e81198799f216d2667b0a0fb9cf9522", size = 2730457, upload-time = "2026-10-13T07:54:39.53Z" }
 wheels = [
@@ -3954,7 +3978,7 @@ name = "tqdm"
 version = "4.70.1"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/0d/ea/b2a5bd54b28a324dae8211928b2d730b6547500342c7e6c6dea08bd0a485/tqdm-4.70.1.tar.gz", hash = "sha256:cefd0eca11b2a37a3aee776544d4f4ae913f02688135b5556b8788dfa474afc4", size = 171846, upload-time = "2026-09-11T07:25:16.601Z" }
 wheels = [
@@ -3968,6 +3992,15 @@ source = { registry = "https://pypi.org/simple" }
 sdist = { url = "https://files.pythonhosted.org/packages/2c/2e/a7fbfe268c8a3b32546930c0297c101d65a4a14c304ad5790a9f478f0e4e/traitlets-5.16.1.tar.gz", hash = "sha256:ed900c2b631aa3a112811139fa97b8d2c3bad5e989656bba4b7e52c7852c18c1", size = 166137, upload-time = "2026-08-03T08:32:36.848Z" }
 wheels = [
     { url = "https://files.pythonhosted.org/packages/ad/66/0d785f0bc5e4315a96c989bb476d0fc07ea4f85132550c7b156ca2035d52/traitlets-5.16.1-py3-none-any.whl", hash = "sha256:f775618166caa0396c8e337099240f2bd3e5e917d203b2e6fbe21a58d3cb1f6b", size = 86211, upload-time = "2026-08-03T08:32:34.48Z" },
+]
+
+[[package]]
+name = "trove-classifiers"
+version = "2026.9.21.13"
+source = { registry = "https://pypi.org/simple" }
+sdist = { url = "https://files.pythonhosted.org/packages/bf/93/af436dfaa845cab5d96f0adbc1e4f3730532d37fa249e4eb796fb1d7fc82/trove_classifiers-2026.9.21.13.tar.gz", hash = "sha256:0a9ebc8d4e2f3e8a22848c5258033035bec17a3012ac3fea16dbaa764489eb71", size = 17085, upload-time = "2026-09-21T13:29:07.301Z" }
+wheels = [
+    { url = "https://files.pythonhosted.org/packages/30/81/0da8afb52a71d0a4f2bd3152357b1a441e393b286374802b9d3addab4ab5/trove_classifiers-2026.9.21.13-py3-none-any.whl", hash = "sha256:8b1ff4f9c191b1040b71c37f1e445ab99732911e3cd91de52838453a854d7a17", size = 14232, upload-time = "2026-09-21T13:29:06.123Z" },
 ]
 
 [[package]]
@@ -3997,7 +4030,7 @@ version = "0.27.3"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
     { name = "annotated-doc" },
-    { name = "colorama", marker = "sys_platform == 'win32' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "colorama", marker = "sys_platform == 'win32'" },
     { name = "rich" },
     { name = "shellingham" },
 ]
@@ -4041,7 +4074,7 @@ name = "tzlocal"
 version = "5.4.4"
 source = { registry = "https://pypi.org/simple" }
 dependencies = [
-    { name = "tzdata", marker = "sys_platform == 'win32' or (extra == 'extra-15-graphiti-duckdb-mcp-server' and extra == 'group-16-sovereign-memory-advisory') or (extra == 'group-16-sovereign-memory-advisory' and extra == 'group-16-sovereign-memory-dev')" },
+    { name = "tzdata", marker = "sys_platform == 'win32'" },
 ]
 sdist = { url = "https://files.pythonhosted.org/packages/81/5b/879b2f932adfa7a053c360d50bc896c977fa6426109185f7c12ebdd0cb9d/tzlocal-5.4.4.tar.gz", hash = "sha256:8dbb8660838688a7b6ba4fed31d18dedf842afb4d47ca050d6d891c2c15f3be4", size = 31170, upload-time = "2026-06-29T08:03:40.026Z" }
 wheels = [
