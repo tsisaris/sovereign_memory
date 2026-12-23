@@ -8,8 +8,8 @@
 #
 # THIS FILE IS THE LIST. Anything installed and absent here is drift,
 # and anything here and absent from the environment is damage. Both
-# are reported by:  env-guard check ~/micromamba/envs/sovereign_memory environment/requirements.lock
-# Regenerate with: env-guard freeze ~/micromamba/envs/sovereign_memory environment/requirements.lock
+# are reported by:  env-guard check ~/micromamba/envs/sovereign_memory environment/sovereign_memory.lock
+# Regenerate with: env-guard freeze ~/micromamba/envs/sovereign_memory environment/sovereign_memory.lock
 
 aiofiles==25.1.0
 aiohappyeyeballs==2.7.1

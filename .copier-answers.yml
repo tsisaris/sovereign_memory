@@ -6,6 +6,9 @@ environment: sovereign_tools
 line_length: 100
 mirror_dirs:
 - data/sovereign
+more_environments:
+-   name: sovereign_memory
+    python_pin: 3.12.15
 project_name: sovereign_memory
 purpose: 'One large, connected, seamless local memory system on DuckDB: every useful
     kind of memory welded into one suite that works with DuckDB, a true superset of
