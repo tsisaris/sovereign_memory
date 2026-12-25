@@ -22,7 +22,7 @@
       "rows": [
         {"name": "vulture", "stops_the_group": false, "run": "export PATH=\"$CHECKERS_ENVIRONMENT/bin:$PATH\"; vulture src --min-confidence 80"},
         {"name": "radon", "stops_the_group": false, "run": "export PATH=\"$CHECKERS_ENVIRONMENT/bin:$PATH\"; radon cc -n C src \u0026\u0026 radon mi -n B src"},
-        {"name": "semgrep", "stops_the_group": false, "run": "export PATH=\"$CHECKERS_ENVIRONMENT/bin:$PATH\"; semgrep scan --config rules --metrics off --error src"}
+        {"name": "semgrep", "stops_the_group": false, "run": "export PATH=\"$CHECKERS_ENVIRONMENT/bin:$PATH\"; SOVEREIGN_ROOT=/sovereign python3 -B /sovereign/portfolio/tools/row_searches.py findings src --rules \"$PWD/rules\" --root ."}
       ]
     }
   ]
